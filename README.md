@@ -2,7 +2,7 @@
 
 ## The sentence
 
-> Pair every new member with a check-in buddy on day one and mint them a shared Duo badge that only grows on days both check in, so a missed day stalls your partner's badge too and neither of you wants to be the one who lets the other down.
+> Pair every new member with a check-in buddy on day one and mint them a shared Duo badge that only grows on days both check in, so a missed day stalls your partner's badge too and neither of you wants to let the other down.
 
 ## Why it should win
 
@@ -39,5 +39,5 @@ or it does not grow, and that is why people return.
 python3 main.py
 ```
 
-This writes the sentence to `/output/entry.txt` (one sentence, 238
+This writes the sentence to `/output/entry.txt` (one sentence, 222
 characters, valid UTF-8).

@@ -12,8 +12,8 @@ import os
 SENTENCE = (
     "Pair every new member with a check-in buddy on day one and mint them "
     "a shared Duo badge that only grows on days both check in, so a missed "
-    "day stalls your partner's badge too and neither of you wants to be "
-    "the one who lets the other down."
+    "day stalls your partner's badge too and neither of you wants to let "
+    "the other down."
 )
 
 
