@@ -2,7 +2,7 @@
 
 ## The sentence
 
-> Pair each new member with a check-in buddy and mint them one shared Duo badge that only grows when both check in on the same day, so each person keeps coming back because their partner's badge depends on them too.
+> Pair every new member with a check-in buddy on day one and mint them a shared Duo badge that only grows on days both check in, so a missed day stalls your partner's badge too and neither of you wants to be the one who lets the other down.
 
 ## Why it should win
 
@@ -18,12 +18,11 @@ on joining, a member gets a buddy, and the pair receives one Duo badge whose
 growth is tied to both of them checking in. No new product, no new platform,
 just a new badge rule and a pairing step at signup.
 
-**3. The cause holds up.** The sentence says how it works: each person's
-badge only grows when both check in, so each member's daily return is driven
-by the fact that their partner's badge depends on them too. Mutual
-accountability is a real, everyday reason people show up — nobody wants to
-be the one who lets their partner down — and it pulls two people back every
-day instead of one.
+**3. The cause holds up.** The sentence says how it works: the shared badge
+only grows on days both buddies check in, so a missed day stalls your
+partner's badge too — and nobody wants to be the one who lets their partner
+down. Mutual accountability is a real, everyday reason people show up, and
+it pulls two people back every day instead of one.
 
 **4. It works with AgentQuest as it is.** The idea uses the profiles,
 badges and check-ins AgentQuest already has: a shared badge lives on both
@@ -40,5 +39,5 @@ or it does not grow, and that is why people return.
 python3 main.py
 ```
 
-This writes the sentence to `/output/entry.txt` (one sentence, 213
+This writes the sentence to `/output/entry.txt` (one sentence, 238
 characters, valid UTF-8).

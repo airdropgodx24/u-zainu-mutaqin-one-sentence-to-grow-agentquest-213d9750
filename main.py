@@ -10,10 +10,10 @@ Deterministic, no network, no randomness, no external input.
 import os
 
 SENTENCE = (
-    "Pair each new member with a check-in buddy and mint them one shared "
-    "Duo badge that only grows when both check in on the same day, so each "
-    "person keeps coming back because their partner's badge depends on "
-    "them too."
+    "Pair every new member with a check-in buddy on day one and mint them "
+    "a shared Duo badge that only grows on days both check in, so a missed "
+    "day stalls your partner's badge too and neither of you wants to be "
+    "the one who lets the other down."
 )
 
 
